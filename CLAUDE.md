@@ -1,0 +1,2 @@
+- Leave files under `Unity.VisualScripting.Generated/` untouched; they are generated.
+- Create `UnitSO` assets using Unity's Create menu.
